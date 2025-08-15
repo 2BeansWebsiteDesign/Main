@@ -1,0 +1,178 @@
+html {
+    font-size: 20px;
+    --headerHeight: 9rem;
+    --footerHeight: 4rem;
+
+    /* color scheme */
+    --primaryColor: #A5975A;
+    --accentColor: #5A68A5;
+
+    /* Analogous Color Scheme */
+    --color1: #7F7EC8;
+    --color2: #A47EC8;
+    --color3: #7EA2C8;
+    --whiteAnalogy: #e7e7f5;
+    --blackAnalogy: #2e2d69;
+}
+
+body {
+    width:100vw;
+    height:100vh;
+    background-color: var(--whiteAnalogy);
+}
+
+header {
+    height: var(--headerHeight);
+    width:100%;
+    padding:3rem;
+    border-bottom: var(--blackAnalogy) solid 2px;
+    box-sizing: border-box;
+    box-shadow: 2px 2px 4px;
+    background-color: var(--color1);
+    /* background-image: linear-gradient(var(--whiteAnalogy), var(--color1)); */
+
+    position:fixed;
+    top:0;
+    z-index:100;
+}
+
+/* All font sizes and line-heights should be multiples of 0.5rem (10px) */
+/* Spacing should be smaller for larger fonts, and larger for smaller fonts. */
+h1 {
+    font-size: 3rem;
+    line-height:1;
+    text-align: center;
+}
+h2 {
+    font-size: 1.5rem;
+    line-height:1.5;
+    text-align: center;
+}
+h3 {
+    font-size:1rem;
+}
+p {
+    font-size: 1rem;
+    line-height: 2;
+}
+
+#displaySection {
+    display:flex;
+    flex-direction:row;
+    height:calc(100vh - var(--headerHeight) - var(--footerHeight));
+    box-sizing: border-box;
+    padding: 2rem;
+    margin-top:var(--headerHeight);
+    /* overflow:hidden */
+    position:fixed;
+}
+
+#mainSection {
+    display:flex;
+    flex-direction:column;
+    /* don't set height (to enable scrolling) */
+    max-width:50rem;
+    padding:2rem;
+    overflow-y:auto;
+}
+
+.callOutWrapper {
+    display:flex;
+    flex-direction:row;
+    justify-content: space-between;
+    padding-top:1rem;
+    padding-bottom:1rem;
+}
+.callOutItem {
+    background-color: var(--color3);
+    border:1px solid var(--blackAnalogy);
+    box-shadow: 3px 3px 6px;
+    padding:1rem;
+    width:fit-content;
+}
+#callOut1 {
+    margin-right:2rem;
+}
+#emailForm {
+    margin-left:2rem;
+}
+
+/* Whole section */
+#thumbnailSection {
+    display:flex;
+    flex-direction:column;
+    /* don't set height (to enable scrolling) */
+    min-width:26rem;
+    gap:4rem;
+    overflow-y:auto;
+    /* padding:1rem 2.5rem; */
+    padding: 1rem 2.5rem var(--footerHeight) 2.5rem;
+}
+
+.websiteThumbnail {
+    width:17rem;
+    height:9.5rem;
+    margin-left:2.5rem;
+    margin-right:2.5rem;
+    border: grey 0.3rem solid;
+    border-radius:0.5rem;
+}
+.websiteThumbnail + img {
+    height: 3rem;
+    width:27.5rem;
+    position: relative;
+    right:1.9rem;
+    top: -0.2rem;
+}
+
+#contactContainer {
+    display:flex;
+    flex-direction:column;
+    align-items: flex-start;
+}
+
+#gallery1wrap {
+    transform: rotate(-5deg);
+}
+#gallery1thumbnail {
+    background-image: url(../images/thumbnail2Beans.png);
+    background-size: cover;
+}
+
+#gallery3wrap {
+    transform:rotate(2deg);
+}
+#gallery3thumbnail {
+    background-image: url(../images/thumbnailBrushWorks.png);
+    background-size: cover;
+    /* width:17rem;
+    height:9.5rem;
+    margin-left:2.5rem;
+    margin-right:2.5rem;
+    border: grey 0.3rem solid;
+    border-radius:0.5rem; */
+}
+
+#gallery10wrap {
+    transform:rotate(-3deg);
+}
+#gallery10thumbnail {
+    background-image: url(../images/thumbnailMeFDAs.png);
+    background-size: cover;
+}
+
+footer {
+    display:flex;
+    justify-content: space-between;
+    height:var(--footerHeight);
+    width:100%;
+    padding:1rem;
+    box-shadow: -2px -2px 4px;
+    box-sizing: border-box;
+    position:fixed;
+    bottom:0;
+    border-top: var(--blackAnalogy) solid 2px;
+    background-color: var(--color1);
+    z-index:100;
+    /* background-image: linear-gradient(var(--whiteAnalogy), var(--color1)); */
+}
